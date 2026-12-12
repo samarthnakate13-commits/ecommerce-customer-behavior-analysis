@@ -4,7 +4,7 @@
 What drives customer spending in an online clothing store, and where can the business increase revenue: subscriptions, discounts, or specific customer groups?
 
 ## Dataset
-- Source: [Kaggle link]
+- Source: [Customer Shopping Trends Dataset (Kaggle)](https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset), version with 37 missing review ratings added for cleaning practice
 - 3,900 purchases, 18 columns: age, gender, item, category, purchase amount (USD), season, review rating, subscription status, shipping type, discount applied, previous purchases, payment method, purchase frequency
 
 ## Tools
